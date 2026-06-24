@@ -1,0 +1,18 @@
+{
+  "name": "fcc-fortune-telling-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "homepage": "https://himanshu-kumar-2301.github.io/fcc-fortune-telling-app",
+  "scripts": {
+    "deploy": "gh-pages -d dist",
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.1.0"
+  }
+}
