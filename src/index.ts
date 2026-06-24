@@ -58,10 +58,10 @@ const renderCard = (drawingType: string, isReversed: boolean, shortName: string,
   </div>
 `;
 
-enum DrawingType {
-  Past = "past",
-  Present = "present",
-  Future = "future",
+const DrawingType = {
+  Past: "past",
+  Present: "present",
+  Future: "future",
 }
 
 class Game {
@@ -217,4 +217,4 @@ class Game {
   }
 }
 
-const game = new Game();
+new Game();
